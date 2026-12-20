@@ -505,6 +505,9 @@
   <project path="tools/test/connectivity" name="platform/tools/test/connectivity" groups="pdk" remote="aosp" />
   <project path="tools/tradefederation" name="platform/tools/tradefederation" groups="notdefault,tradefed" remote="aosp" />
 
+  <!-- HoloDroid -->
+  <project path="packages/apps/HoloLauncherHD" name="Goulsan/android_packages_apps_hololauncher" groups="pdk-fs">
+
   <include name="snippets/cm.xml" />
 
 </manifest>
