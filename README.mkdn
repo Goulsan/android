@@ -1,4 +1,6 @@
-HoloDroid
+HoloDroid | WIP
+===========
+![Logo](logo.jpg)
 ===========
 
 Getting started
