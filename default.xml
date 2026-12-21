@@ -510,5 +510,22 @@
   <project path="packages/apps/HoloLauncherHD" name="Goulsan/android_packages_apps_hololauncher" groups="pdk-fs" remote="ghub" revision="main" />
 
   <include name="snippets/cm.xml" />
+  <!-- Remove some projects for Substratum -->
+<remove-project name="LineageOS/android_frameworks_base" />
+<remove-project name="LineageOS/android_frameworks_native" />
+<remove-project name="LineageOS/android_packages_apps_Settings" />
+<remove-project name="LineageOS/android_packages_apps_PackageInstaller" />
+<remove-project name="LineageOS/android_vendor_cm" />
+<remove-project name="LineageOS/android_build" />
+
+
+<project name="Goulsan/android_frameworks_base-oms" path="frameworks/base" remote="github" revision="cm-14.1" />
+<project name="LineageSubstratum/android_frameworks_native" path="frameworks/native" remote="github" revision="cm-14.1" />
+<project name="LineageSubstratum/android_packages_apps_Settings" path="packages/apps/Settings" remote="github" revision="cm-14.1" />
+<project name="LineageSubstratum/android_packages_apps_PackageInstaller" path="packages/apps/PackageInstaller" remote="github" revision="cm-14.1" />
+<project name="LineageSubstratum/android_vendor_cm" path="vendor/cm" remote="github" revision="cm-14.1" />
+<project name="LineageSubstratum/android_build" path="build" remote="github" revision="cm-14.1" />
+
+<project name="LineageSubstratum/ThemeInterfacer" path="packages/apps/ThemeInterfacer" remote="github" revision="cm-14.1" />
 
 </manifest>
