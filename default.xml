@@ -522,7 +522,7 @@
 <project name="LineageSubstratum/android_frameworks_native" path="frameworks/native" remote="github" revision="cm-14.1" />
 <project name="LineageSubstratum/android_packages_apps_Settings" path="packages/apps/Settings" remote="github" revision="cm-14.1" />
 <project name="LineageSubstratum/android_packages_apps_PackageInstaller" path="packages/apps/PackageInstaller" remote="github" revision="cm-14.1" />
-<project name="LineageSubstratum/android_vendor_holo" path="vendor/cm" remote="github" revision="cm-14.1" />
+<project name="LineageSubstratum/android_vendor_cm" path="vendor/cm" remote="github" revision="cm-14.1" />
 <project name="LineageSubstratum/android_build" path="build" remote="github" revision="cm-14.1" />
 
 <project name="LineageSubstratum/ThemeInterfacer" path="packages/apps/ThemeInterfacer" remote="github" revision="cm-14.1" />
