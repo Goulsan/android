@@ -12,7 +12,6 @@
     <remove-project name="LineageOS/android_system_sepolicy" />
 
     <!-- Track our repos -->
-    <project path="android" name="LineageSubstratum/android" remote="github" revision="cm-14.1" />
     <project path="frameworks/native" name="LineageSubstratum/android_frameworks_native" remote="github" revision="cm-14.1" />
     <project path="packages/apps/Contacts" name="LineageSubstratum/android_packages_apps_Contacts" remote="github" revision="cm-14.1" />
     <project path="packages/apps/ContactsCommon" name="LineageSubstratum/android_packages_apps_ContactsCommon" remote="github" revision="cm-14.1" />
